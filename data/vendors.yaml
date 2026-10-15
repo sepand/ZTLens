@@ -2,9 +2,8 @@
 # Regenerate with: cd scripts/vendor-sync && npm ci && npm run sync
 # Edit scripts/vendor-sync/pillar-keywords.yaml to change category matching.
 
-generated_at: '2026-10-01T12:33:40.570Z'
+generated_at: '2026-10-15T10:57:25.792Z'
 sources:
-  - aws-marketplace
   - curated-enterprise
   - gcp-marketplace-manual
 disclaimer: >-
@@ -56,9 +55,8 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=BeyondTrust
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
@@ -97,9 +95,8 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Carbon+Black
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
@@ -138,9 +135,8 @@ pillars:
         function: identify
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Checkmarx
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
@@ -179,9 +175,8 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Thales+CipherTrust
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
@@ -220,9 +215,8 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Check+Point+CloudGuard
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
@@ -231,126 +225,6 @@ pillars:
   - id: automation-orchestration
     pillar: Automation & Orchestration
     vendors:
-      - name: Prisma Browser for Business
-        publisher: Palo Alto Networks
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-b4uuvy7vqyzhg
-      - name: Fortinet FortiCNAPP
-        publisher: Fortinet Inc.
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-35pip7pt7ilbi
-      - name: IBM Cloudability - Cost Optimization, Governance & FinOps Management
-        publisher: IBM Software
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-h77jedsmpzs4k
-      - name: ADNS for Amazon Route 53 Resolver DNS Firewall (30-Day Free Trial, PAYG)
-        publisher: Palo Alto Networks
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-lrceyvgks3z6o
-      - name: IBM Verify SaaS - IAM for Workforce and CIAM on AWS
-        publisher: IBM Software
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-iiszdvskbakmo
-      - name: Okta Workforce - Starter
-        publisher: Okta, Inc
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-ikjixnsj5vogk
-      - name: IBM Verify Identity Access
-        publisher: IBM Software
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-qbnvya3ibhlr2
-      - name: IBM Security Verify Governance
-        publisher: IBM Software
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-rbftd2djwojl2
-      - name: IBM Guardium Data Detection & Response
-        publisher: IBM Software
-        category: Cloud Governance
-        function: respond
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-ukvsu4lwl7j6c
-      - name: Cisco Duo - Essentials Edition
-        publisher: Cisco Systems, Inc.
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-jvqrwrqgmy3ig
-      - name: Cisco Duo - Advantage Edition
-        publisher: Cisco Systems, Inc.
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-z2ivuhfjx3hqa
-      - name: FortiPAM
-        publisher: Fortinet Inc.
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-qayh7a3k4x7fu
-      - name: Cisco Duo - Premier Edition
-        publisher: Cisco Systems, Inc.
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-4zpn2qxfjx2i4
-      - name: Cloud Resilience Assessment Report
-        publisher: ControlMonkey
-        category: Cloud Governance
-        function: recover
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-jsmz7ziu3sqoa
-      - name: Check Point SASE Private Access (formerly Harmony SASE)
-        publisher: Check Point Software Technologies
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-eeoqyol2vtvw4
-      - name: WarpStream
-        publisher: Confluent
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-aciq4fyplkpgy
-      - name: VM-series - Advanced security Subs (PAYG) using CFT templates
-        publisher: Palo Alto Networks
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-7rmiex3uw3wfy
-      - name: Observo AI
-        publisher: SentinelOne
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-ofvcippnsr6ww
-      - name: Check Point SASE Internet Access (formerly Harmony SASE)
-        publisher: Check Point Software Technologies
-        category: Cloud Governance
-        function: govern
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-7h3xusmzeqcpe
-      - name: Deloitte Consulting (USA) - Cloud Managed Services
-        publisher: Deloitte Consulting LLP
-        category: Cloud Governance
-        function: recover
-        source: aws-marketplace
-        url: https://aws.amazon.com/marketplace/pp/prodview-uts5qslj55f24
       - name: Splunk SOAR
         publisher: Splunk
         category: Security Orchestration & Automation
@@ -376,9 +250,8 @@ pillars:
         source: curated-enterprise
         url: >-
           https://aws.amazon.com/marketplace/search/results?searchTerms=ServiceNow+Security+Operations
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
@@ -429,9 +302,8 @@ pillars:
         function: detect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Rapid7
-    generated_at: '2026-10-01T12:33:40.570Z'
+    generated_at: '2026-10-15T10:57:25.792Z'
     sources:
-      - aws-marketplace
       - curated-enterprise
       - gcp-marketplace-manual
     disclaimer: >-
