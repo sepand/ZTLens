@@ -2,7 +2,7 @@
 # Regenerate with: cd scripts/vendor-sync && npm ci && npm run sync
 # Edit scripts/vendor-sync/pillar-keywords.yaml to change category matching.
 
-generated_at: '2026-10-15T10:57:25.792Z'
+generated_at: '2026-11-01T12:45:57.830Z'
 sources:
   - curated-enterprise
   - gcp-marketplace-manual
@@ -55,7 +55,7 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=BeyondTrust
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
@@ -95,7 +95,7 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Carbon+Black
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
@@ -135,7 +135,7 @@ pillars:
         function: identify
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Checkmarx
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
@@ -175,7 +175,7 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Thales+CipherTrust
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
@@ -215,7 +215,7 @@ pillars:
         function: protect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Check+Point+CloudGuard
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
@@ -250,7 +250,7 @@ pillars:
         source: curated-enterprise
         url: >-
           https://aws.amazon.com/marketplace/search/results?searchTerms=ServiceNow+Security+Operations
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
@@ -302,7 +302,7 @@ pillars:
         function: detect
         source: curated-enterprise
         url: https://aws.amazon.com/marketplace/search/results?searchTerms=Rapid7
-    generated_at: '2026-10-15T10:57:25.792Z'
+    generated_at: '2026-11-01T12:45:57.830Z'
     sources:
       - curated-enterprise
       - gcp-marketplace-manual
